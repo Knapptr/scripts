@@ -1,0 +1,36 @@
+2026-04-07 08:46:23 - [swaybg-1.2.2/main.c:332] Found config * for output eDP-1 ((null))
+2026-04-07 08:46:43 - [swaybg-1.2.2/main.c:332] Found config * for output eDP-1 ((null))
+2026-04-07 08:47:24 - [swaybg-1.2.2/main.c:332] Found config * for output eDP-1 ((null))
+Usage: swaybg <options...>
+
+  -c, --color RRGGBB     Set the background color.
+  -h, --help             Show help message and quit.
+  -i, --image <path>     Set the image to display.
+  -m, --mode <mode>      Set the mode to use for the image.
+  -o, --output <name>    Set the output to operate on or * for all.
+  -v, --version          Show the version number and quit.
+
+Background Modes:
+  stretch, fit, fill, center, tile, or solid_color
+Usage: swaybg <options...>
+
+  -c, --color RRGGBB     Set the background color.
+  -h, --help             Show help message and quit.
+  -i, --image <path>     Set the image to display.
+  -m, --mode <mode>      Set the mode to use for the image.
+  -o, --output <name>    Set the output to operate on or * for all.
+  -v, --version          Show the version number and quit.
+
+Background Modes:
+  stretch, fit, fill, center, tile, or solid_color
+Usage: swaybg <options...>
+
+  -c, --color RRGGBB     Set the background color.
+  -h, --help             Show help message and quit.
+  -i, --image <path>     Set the image to display.
+  -m, --mode <mode>      Set the mode to use for the image.
+  -o, --output <name>    Set the output to operate on or * for all.
+  -v, --version          Show the version number and quit.
+
+Background Modes:
+  stretch, fit, fill, center, tile, or solid_color
